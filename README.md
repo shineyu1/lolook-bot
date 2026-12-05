@@ -1,4 +1,6 @@
-# Lolook Bot 本地测试版
+# Lolook Bot
+
+> **English overview:** A lightweight Telegram group-chat agent I built to catch spam/ads, answer recurring community questions from a local knowledge base, and route borderline messages into an admin review queue before taking action. Runs locally with rule-based fallback or any OpenAI-compatible / DeepSeek model.
 
 这是一个群聊 Agent 的本地测试版，第一阶段用于验证 Telegram 群里的广告识别、知识库问答、管理员审核和经验沉淀。
 
